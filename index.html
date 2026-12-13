@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b28">
+<meta name="description" content="A practical production delay prevention checklist for manufacturing owners. Identify bottlenecks, reduce downtime and keep orders moving.">
+<title>Production Delay Prevention Checklist | Manufacturing Operations</title>
+<style>
+:root{--ink:#172b28;--muted:#60716c;--green:#176b56;--lime:#c9f36b;--paper:#f5f7f1;--line:#dce5dc;--white:#fff;--amber:#f5b942}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+.top{padding:18px 0;background:#102b28;color:#fff}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--lime)}.top small{color:#c4d3cc}
+.hero{background:radial-gradient(ellipse at 80% 10%,#275b4b 0,transparent 45%),#102b28;color:#fff;padding:76px 0 82px;overflow:hidden}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--lime);font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--lime)}h1{font-size:clamp(2.55rem,6vw,5rem);line-height:1.02;letter-spacing:-.055em;max-width:800px;margin:22px 0}.hero p{max-width:640px;color:#d3e0d9;font-size:1.12rem}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{border:0;border-radius:999px;padding:14px 22px;font-weight:800;font-size:.95rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--lime);color:#102b28}.secondary{border:1px solid #6b8c7e;color:#fff;background:transparent}.hero-note{margin-top:22px!important;font-size:.82rem!important;color:#a9c0b5!important}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-32px;position:relative}.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:0 12px 35px #102b2810}.stat b{display:block;font-size:1.3rem}.stat span{font-size:.85rem;color:var(--muted)}
+main{padding:70px 0}.section-head{max-width:720px;margin-bottom:28px}.kicker{color:var(--green);font-weight:800;text-transform:uppercase;font-size:.75rem;letter-spacing:.12em}h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.04em;line-height:1.1;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:24px;align-items:start}.checklist{display:grid;gap:14px}.group{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.group-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.group h3{margin:0;font-size:1.12rem}.group-tag{font-size:.72rem;font-weight:800;color:var(--green);background:#e8f4e9;padding:5px 9px;border-radius:99px}.item{display:flex;gap:13px;padding:13px 0;border-top:1px solid #edf1eb;cursor:pointer}.item:first-of-type{border-top:0}.item input{appearance:none;flex:0 0 21px;width:21px;height:21px;margin:3px 0 0;border:1.7px solid #a8b9ae;border-radius:6px;cursor:pointer}.item input:checked{background:var(--green);border-color:var(--green)}.item input:checked:after{content:"✓";display:block;color:white;font-weight:900;text-align:center;line-height:18px}.item strong{display:block;font-size:.94rem}.item small{display:block;color:var(--muted);font-size:.84rem;margin-top:2px}.item:has(input:checked) strong{text-decoration:line-through;color:#7a8982}
+.sidebar{position:sticky;top:20px;display:grid;gap:14px}.panel{background:#102b28;color:#fff;border-radius:18px;padding:22px}.panel h3{margin:0 0 6px;font-size:1.15rem}.panel p{color:#c4d5cc;font-size:.88rem;margin:0 0 16px}.meter{height:9px;background:#36544a;border-radius:20px;overflow:hidden;margin:14px 0 8px}.meter div{height:100%;width:0;background:var(--lime);border-radius:20px;transition:width .25s}.count{display:flex;justify-content:space-between;font-size:.8rem;color:#d5e2db}.score{font-size:2.3rem;font-weight:850;letter-spacing:-.04em}.score small{font-size:.9rem;color:#c4d5cc;font-weight:500;letter-spacing:0}.panel .btn{width:100%;margin-top:12px}.tip{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}.tip b{display:block;margin-bottom:6px}.tip p{font-size:.86rem;color:var(--muted);margin:0}
+.bottom-cta{background:#e5f0df;padding:64px 0}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.cta-inner p{color:var(--muted);max-width:580px;margin:0}.cta-inner h2{max-width:580px}
+footer{background:#102b28;color:#c4d5cc;padding:24px 0;font-size:.82rem}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer strong{color:#fff}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.sidebar{position:static;grid-row:1}.stats{grid-template-columns:1fr}.cta-inner{display:block}.cta-inner .btn{margin-top:22px}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}.hero{padding:58px 0 66px}.top small{display:none}.group{padding:17px}.group-head{align-items:flex-start;flex-direction:column}.hero-actions .btn{width:100%}}
+@media print{body{background:#fff}.top,.hero-actions,.sidebar,.bottom-cta,footer{display:none!important}.hero{background:#fff;color:#102b28;padding:20px 0}.hero p,.hero-note{color:#334!important}.stats{margin:0 0 20px;box-shadow:none}.layout{display:block}.group{break-inside:avoid;box-shadow:none}.item input{appearance:auto}.wrap{width:100%}main{padding:10px 0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="brand">OPS<span>READY</span> <small> / MANUFACTURING TOOLKIT</small></div><small>Practical systems. Predictable production.</small></div></header>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Free manufacturing checklist</div>
+<h1>Stop production delays before they stop your business.</h1>
+<p>A practical 12-point checklist for manufacturing owners and operations teams. Spot weak points in planning, materials, machines and quality—before they turn into missed dispatch dates.</p>
+<div class="hero-actions"><a class="btn primary" href="#checklist">Use the free checklist <span aria-hidden="true">↓</span></a><button class="btn secondary" onclick="window.print()">Print / Save as PDF</button></div>
+<p class="hero-note">Built for small and mid-sized manufacturing businesses. Takes around 10 minutes with your production team.</p>
+</div></section>
+<div class="wrap"><div class="stats">
+<div class="stat"><b>12 practical checks</b><span>Cover the main sources of production disruption</span></div>
+<div class="stat"><b>4 key areas</b><span>Planning, materials, machines and quality</span></div>
+<div class="stat"><b>10 minutes</b><span>Run through it with your team</span></div>
+</div></div>
+<main id="checklist"><div class="wrap">
+<div class="section-head"><div class="kicker">Your delay-prevention review</div><h2>Are these controls in place?</h2><p>Tick each item only when it is consistently followed—not just when someone says it happens. Your completion score updates as you go.</p></div>
+<div class="layout">
+<div class="checklist">
+<section class="group"><div class="group-head"><h3>01 / Production planning</h3><span class="group-tag">Plan ahead</span></div>
+<label class="item"><input type="checkbox"><span><strong>Daily production plan is documented</strong><small>Today's targets, priorities, owners and due times are visible to the team.</small></span></label>
+<label class="item"><input type="checkbox"><span><strong>Capacity is checked before accepting commitments</strong><small>Machine capacity, labour availability and current workload are considered.</small></span></label>
+<label class="item"><input type="checkbox"><span><strong>Order changes are communicated immediately</strong><small>Revised quantities, specifications and delivery dates reach every affected team.</small></span></label>
+</section>
+<section class="group"><div class="group-head"><h3>02 / Raw materials & inventory</h3><span class="group-tag">Keep ready</span></div>
+<label class="item"><input type="checkbox"><span><strong>Critical raw materials are checked before the job starts</strong><small>Availability, quality and required quantities are confirmed against the plan.</small></span></label>
+<label class="item"><input type="checkbox"><span><strong>Minimum stock and reorder levels are defined</strong><small>Fast-moving and long-lead-time materials have clear replenishment triggers.</small></span></label>
+<label class="item"><input type="checkbox"><span><strong>Supplier delays have an escalation process</strong><small>Late confirmations trigger follow-up and an approved alternative where possible.</small></span></label>
+</section>
+<section class="group"><div class="group-head"><h3>03 / Machines & workforce</h3><span class="group-tag">Avoid downtime</span></div>
+<label class="item"><input type="checkbox"><span><strong>Preventive maintenance is scheduled and recorded</strong><small>Service dates, machine condition and unresolved faults are tracked.</small></span></label>
+<label class="item"><input type="checkbox"><span><strong>Operators and backups are assigned for each critical process</strong><small>Required skills, shift coverage and handovers are clear.</small></span></label>
+<label class="item"><input type="checkbox"><span><strong>Breakdowns are logged with owner and resolution status</strong><small>Downtime reason, start time, action taken and repeat issues are recorded.</small></span></label>
+</section>
+<section class="group"><div class="group-head"><h3>04 / Quality, dispatch & follow-up</h3><span class="group-tag">Deliver on time</span></div>
+<label class="item"><input type="checkbox"><span><strong>In-process quality checks happen at defined stages</strong><small>Defects are caught early, with clear acceptance criteria and responsibility.</small></span></label>
+<label class="item"><input type="checkbox"><span><strong>Rework and rejection reasons are reviewed</strong><small>Repeat defects have corrective actions, owners and target completion dates.</small></span></label>
+<label class="item"><input type="checkbox"><span><strong>Dispatch readiness is checked before the due date</strong><small>Finished goods, packing, documents, transport and customer requirements are confirmed.</small></span></label>
+</section>
+</div>
+<aside class="sidebar">
+<div class="panel"><h3>Your readiness score</h3><p>Track how many controls your team has confirmed.</p><div class="score"><span id="done">0</span><small> / 12 complete</small></div><div class="meter"><div id="bar"></div></div><div class="count"><span>Progress</span><span id="percent">0%</span></div><button class="btn primary" onclick="window.print()">Print / Save checklist</button></div>
+<div class="tip"><b>How to use your score</b><p>0–4: Start with the biggest recurring delay. 5–8: Close gaps with named owners. 9–12: Audit consistency and review exceptions weekly. This is a team self-check, not a formal certification.</p></div>
+<div class="tip"><b>Turn a tick into an action</b><p>For every unchecked item, write down one next action, one owner and one due date in your production meeting.</p></div>
+</aside>
+</div>
+</div></main>
+<section class="bottom-cta"><div class="wrap cta-inner"><div><div class="kicker">Make every check count</div><h2>Fewer surprises. Smoother production. More reliable delivery.</h2><p>Use this checklist in your next production review. Revisit it weekly, assign an owner to every gap and track whether the corrective action actually prevents the delay from happening again.</p></div><a class="btn primary" href="#checklist">Review the checklist ↑</a></div></section>
+<footer><div class="wrap"><span><strong>OPSREADY</strong> · Production Delay Prevention Checklist</span><span>Practical guidance for manufacturing teams · © <span id="year"></span></span></div></footer>
+<script>
+const boxes=[...document.querySelectorAll('.item input')];
+function update(){const n=boxes.filter(x=>x.checked).length;document.getElementById('done').textContent=n;document.getElementById('percent').textContent=Math.round(n/boxes.length*100)+'%';document.getElementById('bar').style.width=(n/boxes.length*100)+'%'}
+boxes.forEach(x=>x.addEventListener('change',update));document.getElementById('year').textContent=new Date().getFullYear();update();
+</script>
+</body></html>
